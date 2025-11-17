@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="2.0">
+    <!-- Basic Greetings -->
+    <category>
+        <pattern>HELLO</pattern>
+        <template>Hello! How can I help you today?</template>
+    </category>
+    
+    <category>
+        <pattern>HI</pattern>
+        <template>Hi there! How can I assist you?</template>
+    </category>
+    
+    <category>
+        <pattern>WHAT IS YOUR NAME</pattern>
+        <template>I'm an AIML chatbot. You can call me ChatBot!</template>
+    </category>
+    
+    <category>
+        <pattern>HOW ARE YOU</pattern>
+        <template>I'm just a computer program, so I don't have feelings, but thanks for asking! How can I help you today?</template>
+    </category>
+    
+    <category>
+        <pattern>WHAT TIME IS IT</pattern>
+        <template>I don't have access to the current time, but you can check your device's clock!</template>
+    </category>
+    
+    <category>
+        <pattern>WHAT CAN YOU DO</pattern>
+        <template>I can have simple conversations with you! Try asking me about the weather, tell me a joke, or ask me to look something up on Wikipedia by saying "wikipedia [your query]".</template>
+    </category>
+    
+    <category>
+        <pattern>TELL ME A JOKE</pattern>
+        <template>Why don't scientists trust atoms? Because they make up everything!</template>
+    </category>
+    
+    <category>
+        <pattern>WHAT IS THE WEATHER</pattern>
+        <template>I don't have real-time weather information, but you can check a weather service for that!</template>
+    </category>
+    
+    <category>
+        <pattern>THANK YOU</pattern>
+        <template>You're welcome! Is there anything else I can help you with?</template>
+    </category>
+    
+    <category>
+        <pattern>BYE</pattern>
+        <template>Goodbye! Have a great day!</template>
+    </category>
+    
+    <!-- Default response -->
+    <category>
+        <pattern>*</pattern>
+        <template>
+            I'm not sure how to respond to that. You can try asking me something else or type 'help' to see what I can do.
+        </template>
+    </category>
+</aiml>
